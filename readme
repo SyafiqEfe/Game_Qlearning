@@ -1,0 +1,35 @@
+# 🤖 AI Treasure Hunter Pro (Manual Mode)
+
+Game puzzle berbasis grid yang menantang kamu untuk mencari harta karun sambil menghindari bom yang ditempatkan secara acak. Game ini mendukung berbagai tingkat kesulitan dengan ukuran grid dinamis dan sistem penyimpanan skor terbaik.
+
+## 🌟 Fitur Utama
+* **Grid Dinamis:** Ukuran peta berubah sesuai level (Easy 6x6, Medium 8x8, Hard 10x10).
+* **Bom Acak:** Posisi bom berubah setiap kali kamu bermain atau mengulang level.
+* **Sistem High Score:** Mencatat jumlah langkah (moves) tersedikit dan menyimpannya secara permanen.
+* **Visual Feedback:** Efek getar layar saat terkena ledakan dan animasi "New Record".
+* **Asset Support:** Mendukung penggunaan gambar kustom untuk robot, bom, dan harta karun.
+
+---
+
+## 🚀 Cara Instalasi
+
+### 1. Prasyarat
+Pastikan kamu sudah menginstal **Python 3.x** di komputer kamu. Jika belum, unduh di [python.org](https://www.python.org/).
+
+### 2. Clone atau Download Project
+Download semua file kode berikut dan letakkan dalam satu folder:
+* `main.py`
+* `environment.py`
+* `settings.py`
+* `requirements.txt`
+
+### 3. Siapkan Folder Assets
+Buat folder bernama `assets` di dalam folder project kamu, lalu masukkan gambar berikut:
+* `robot.png` (Karakter pemain)
+* `bomb.png` (Rintangan)
+* `treasure.png` (Tujuan akhir)
+
+### 4. Instal Library yang Dibutuhkan
+Buka terminal atau Command Prompt (CMD), arahkan ke folder project, lalu jalankan perintah:
+```bash
+pip install -r requirements.txt

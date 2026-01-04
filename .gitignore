@@ -1,0 +1,20 @@
+# Python bytecode (Cache)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Game Data (Skor lokal agar tidak menimpa skor orang lain)
+highscore.txt
+
+# Editor folder (VS Code, PyCharm, dll)
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
